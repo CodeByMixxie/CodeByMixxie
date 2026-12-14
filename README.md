@@ -1,8 +1,8 @@
-# Hi there 👋 I'm Michelle Bachan
+# Hello stranger, I'm Michelle Bachan
 
 🎓 BTech CSE student at Bennett University (Class of 2029)  
-💻 Learning Python, problem-solving, and how to build cool stuff  
-📚 Exploring app & game development (Pygame, Kivy soon!)  
+💻 Learning web development, full-stack development
+📚 Exploring ideas and apps
 ⭐ 5⭐️ in Python on HackerRank  
 🔗 [Check out my LinkedIn](https://www.linkedin.com/in/michelle-bachan-9656ab367/)
 
@@ -14,5 +14,9 @@
 - VS Code
 - Java
 - SQL
+- HTML
+- CSS
+- C++
+- Javascript
 
 Thanks for visiting!
